@@ -35,7 +35,7 @@ The server, the marketing site, and internal marketing tooling are private. The 
 
 ## Where is my data stored?
 
-Falkenstein, Germany — that's where both the object storage holding your encrypted files and the API servers run today. We do not use AWS, Azure, or Google Cloud. All infrastructure is within the EU, and the company (Initlabs B.V.) is Dutch, with no US parent.
+Data centers in Germany and Finland, with the Netherlands coming soon — that's where the object storage holding your encrypted files and the API servers run today. We do not use AWS, Azure, or Google Cloud. All infrastructure is within the EU, and the company (Initlabs B.V.) is Dutch, with no US parent.
 
 See [Beebeeb's security page](https://beebeeb.io/security) for more on jurisdiction.
 
@@ -47,7 +47,7 @@ Not yet, but it's on the roadmap. The server code is structurally designed to su
 
 There is no hard file size limit in the client or server. Very large files (>10 GB) will take significant time to encrypt and upload depending on your connection. We recommend the CLI or desktop app for large files rather than the browser.
 
-Plans start at 100 GB (Starter) and scale to 200 GB (Basic) and 1 TB base with paid add-ons up to 99 TB self-serve (Pro) — see [beebeeb.io/pricing](https://beebeeb.io/pricing) for current plans and prices. Beyond 99 TB, contact support for a custom quote; we never promise "unlimited" storage.
+Plans start at 100 GB (Starter) and scale to 200 GB (Basic) and 1 TB base with paid add-ons up to 99 TB self-serve (Pro) — see [beebeeb.io/pricing](https://beebeeb.io/pricing) for current plans and prices. There is no free tier; new accounts get a free trial. Beyond 99 TB, contact support for a custom quote; we never promise "unlimited" storage.
 
 ## Does Beebeeb work offline?
 

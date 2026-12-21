@@ -92,13 +92,13 @@ Share passphrases are hashed with Argon2id (memory: 64 MiB, iterations: 3, paral
 
 ## Where encryption runs
 
-All encryption and decryption runs in your browser (WebAssembly) or natively in the iOS and desktop apps, and in the CLI. (Android ships after the iOS launch — see [Mobile setup](/guides/mobile/).) The underlying Rust cryptography library is open source at [github.com/beebeeb-io/core](https://github.com/beebeeb-io/core), along with the [CLI](https://github.com/beebeeb-io/cli), [web](https://github.com/beebeeb-io/web), [mobile](https://github.com/beebeeb-io/mobile), and [desktop](https://github.com/beebeeb-io/desktop) clients. The server, which never handles plaintext or keys, is not open source.
+All encryption and decryption runs in your browser (WebAssembly) or natively in the iOS and desktop apps, and in the CLI. (Android is in Google Play internal testing — see [Mobile setup](/guides/mobile/).) The underlying Rust cryptography library is open source at [github.com/beebeeb-io/core](https://github.com/beebeeb-io/core), along with the [CLI](https://github.com/beebeeb-io/cli), [web](https://github.com/beebeeb-io/web), [mobile](https://github.com/beebeeb-io/mobile), and [desktop](https://github.com/beebeeb-io/desktop) clients. The server, which never handles plaintext or keys, is not open source.
 
 Beebeeb's own code has not been externally audited yet — the crypto core has been reviewed in house by the founding engineers, and every commit is merged by a human, but no independent third party has evaluated it. If you want to verify the encryption for yourself, the library is open source: read it, or compile it and compare the binary to what we serve.
 
 ## Infrastructure
 
-Ciphertext is stored in Falkenstein, Germany. API servers run on infrastructure in the same location. Everything is operated by Initlabs B.V. (Wijchen, Netherlands). No US parent company, and no US infrastructure in the data path.
+Ciphertext is stored in data centers in Germany and Finland, with the Netherlands coming soon. API servers run on infrastructure in the same region. Everything is operated by Initlabs B.V. (Wijchen, Netherlands). No US parent company, and no US infrastructure in the data path.
 
 See [Beebeeb's security page](https://beebeeb.io/security) for more on jurisdiction and infrastructure.
 

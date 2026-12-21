@@ -1,13 +1,13 @@
 ---
 title: Mobile setup
-description: What the Beebeeb iOS app does — sign in, camera roll upload, photo backup, and Share Extension support. Coming to the App Store; not yet available.
+description: What the Beebeeb iOS app does — sign in, camera roll upload, photo backup, and Share Extension support. On the App Store; Android is in internal testing.
 ---
 
 The Beebeeb iOS app gives you encrypted access to your files from your phone, with background photo backup and Share Extension support.
 
 ## Installation
 
-**The iOS app is not on the App Store yet.** It's in active development and review, and this page describes what it does once it's available — see [beebeeb.io/download](https://beebeeb.io/download) for current status. Android is planned to follow after the iOS launch; until then, use the [web app](https://app.beebeeb.io) or the [CLI](/cli/install/) on Android.
+**The iOS app is on the App Store.** Android is in Google Play internal testing; until it opens up, use the [web app](https://app.beebeeb.io) or the [CLI](/cli/install/) on Android. See [beebeeb.io/download](https://beebeeb.io/download) for current status.
 
 The app requires iOS 16.0 or later. An Apple Silicon Mac with macOS 13+ can run the iOS version natively.
 
